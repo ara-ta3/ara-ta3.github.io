@@ -1,5 +1,14 @@
 [
   {
+    "title": "2026年11月に読んだ＆読んでいる本たち",
+    "link": "https://arata.hatenadiary.com/entry/2026/12/01/000000",
+    "pubDate": "2026-12-01T00:00:00+09:00",
+    "source": "hatena",
+    "contentSnippet": "ランキング参加中読書 会社のチームで読んでいる本とちょっと気になってた本が進んだという感じ。 セキュリティ関連への必要度合いが高まって読もうという気持ちが高まっているのでうまくこの気持ちを利用していきたい。 読んだ本 UXデザインの法則 ―最高の…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/39befbb930449a1455ffb964e0eb6690af1e4219/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12704591929891012463%2F14729835035338629042%2F1796050841",
+    "bookmarkCount": 0
+  },
+  {
     "title": "YAPC::Tokyo 2026 に参加してきました 〜過去と未来と今と〜 #yapcjapan",
     "link": "https://arata.hatenadiary.com/entry/2026/11/29/224500",
     "pubDate": "2026-11-29T22:45:00+09:00",
@@ -1037,6 +1046,7 @@
     "pubDate": "2019-07-16T20:25:56+09:00",
     "source": "hatena",
     "contentSnippet": "個人のレポジトリからタイトル通り通知させようとしたら全然できなくて困った話です。 結論Slackのドキュメントが少し古いのか間違っていて、 .travis.ymlに生成される設定が間違ったものになってしまうことが原因でした。 Slackの設定(間違ってるやつ) Trav…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1045,6 +1055,7 @@
     "pubDate": "2019-06-14T19:59:01+09:00",
     "source": "hatena",
     "contentSnippet": "こんばんは、普段ScalaでMySQL用のライブラリにScalikJDBCを利用していて、 QueryDSLをよく使ったりしているんですが、 ふとMySQL固有のクエリを使いたくなった時に、テーブル名やカラム名はべた書きではなく、 case classに定義しているものを使いたい…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1089,6 +1100,7 @@
     "pubDate": "2018-09-01T18:45:10+09:00",
     "source": "hatena",
     "contentSnippet": "最近Scalaのコードを書いててフレームワークに付随しないタイプのValidationのライブラリなんか無いかなー と探していたらAccordというものを見つけたので触ってみた備忘録です。 http://wix.github.io/accord/index.html 準備 検証用…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1106,6 +1118,7 @@
     "pubDate": "2018-05-10T21:24:32+09:00",
     "source": "hatena",
     "contentSnippet": "久しぶりにScalaを触ってMySQLにクエリを投げたいだけなんだけど、 それすらもぱっとは思い出せなかったので備忘録として書いとこうと思います。 scalikedjbc github.com 検証用レポジトリはこちら。 make run で多分動きます。 github.com …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1114,6 +1127,7 @@
     "pubDate": "2018-03-27T15:31:23+09:00",
     "source": "hatena",
     "contentSnippet": "phpで空オブジェクトを出力したくなって、 おもむろに json_encode([]); とやったら空配列になってしまいました。 $php -a Interactive shell php > echo json_encode([]); [] さてどうしたものかと思ってふと浮かん…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1131,6 +1145,7 @@
     "pubDate": "2018-03-16T21:24:48+09:00",
     "source": "hatena",
     "contentSnippet": "普段phpでログを出力するのにmonologを使っていて、 開発時にはdocker-composeでサーバを起動してログを標準出力に出したりしています。 開発時に例外が発生したタイミングでmonolog経由でエラーログを出しているのですが、 stack traceが1行に表示され…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1139,6 +1154,7 @@
     "pubDate": "2018-03-08T21:11:14+09:00",
     "source": "hatena",
     "contentSnippet": "travisでdocker container上のmysqlに接続しようとしたらなぜか接続できずハマりました。 最終的な原因は $HOME/.my.cnf に設定が上書きされてたのという点でした。 検証用にちょろっと書いたレポジトリはこちら github.com travis上で…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1147,6 +1163,7 @@
     "pubDate": "2017-12-31T20:02:20+09:00",
     "source": "hatena",
     "contentSnippet": "なんとなく振り返ります 今年は 1月に突発性難聴になり、 2月は知り合いの結婚式で仙台に行き、 3月は一緒にコミュニティ運営してて海外に行ってる親友の結婚式に行き、 5月最後に会社のチームで合宿に行き、 techlog.voyagegroup.com 6月に1dayのインターン…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1182,6 +1199,7 @@
     "pubDate": "2017-10-27T21:02:41+09:00",
     "source": "hatena",
     "contentSnippet": "ISUCON7予選と同じ環境を立ち上げたいなーと思ってsakura cloudのterraformを触ってみたのでそのメモです。 第一歩目として単にサーバを立ち上げて見ました。 さくらのクラウドユーザコミュニティによる公認ツールがあるようなのでそれを使いました。 github…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1208,6 +1226,7 @@
     "pubDate": "2017-10-15T20:53:01+09:00",
     "source": "hatena",
     "contentSnippet": "ISUCONでredis使おうと思った時にPHPからredis触ったこと無いなということに気がついたので、 触れる用にphpredisを試してみた備忘録です。 利用したPHPのversionは 7.1.10 です。 php -v PHP 7.1.10 (cli) (built: …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1216,6 +1235,7 @@
     "pubDate": "2017-08-31T22:02:45+09:00",
     "source": "hatena",
     "contentSnippet": "気がついたらterraformのバージョンが上がってました。 使ってた時は0.8.xだった気がしたけど、 この前見たら0.10.xになってて、なるほど〜となりました。 細かいCHANGE LOGは terraform/CHANGELOG.md at master · hashic…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1314,6 +1334,7 @@
     "pubDate": "2016-12-31T13:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "なんとなく振り返って、来年の自分が一年前に何を思っていたかをまとめるだけの記事です。 去年の日記みてとりあえず大変な一年だったとか言ってるけど結局今年も大変だった気がする。 人生がカラフルに色づいていて楽しい arata.hatenadiary.com ■去年書い…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 4
   },
   {
@@ -1448,6 +1469,7 @@
     "pubDate": "2016-01-17T01:08:30+09:00",
     "source": "hatena",
     "contentSnippet": "nodeのなんらかのモジュールを作ろうとしていて、実際に他のライブラリから呼んで動くかどうか確認したい時ありませんか。 私は毎度package.jsonに \"hoge\" : \"https://github.com/foo/bar.git\" みたいな書き方できるので、github上…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 2
   },
   {
@@ -1465,6 +1487,7 @@
     "pubDate": "2015-12-31T17:25:01+09:00",
     "source": "hatena",
     "contentSnippet": "スクレイピングのストレージにMongoDBをなんとなく使っていて、その時にnodejsからmongooseを使ってデータを突っ込んでます。 その時になぜか固まってしまったので、原因を追ってみました。 Mongoose ODM v4.3.4 事象 connection生成して、Mo…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1482,6 +1505,7 @@
     "pubDate": "2015-12-20T23:14:09+09:00",
     "source": "hatena",
     "contentSnippet": "この記事は PHP - Qiita Advent Calendar 2015 - Qiita の20日分として書かれています。 個人的な開発でLaravel製マイクロフレームワークLumenを利用しているので、デプロイ等に使えないかと思いLaravel製のTask Runner「…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1490,6 +1514,7 @@
     "pubDate": "2015-12-17T21:47:57+09:00",
     "source": "hatena",
     "contentSnippet": "この記事は Dark - Developers at Real Kommunity Advent Calendar 2015 - Adventar の17日目として書かれています。 こんにちは。https://twitter.com/ara_ta3 です。 Darkのコミュニティ…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1561,6 +1586,7 @@
     "pubDate": "2015-12-07T09:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "この記事は Dark - Developers at Real Kommunity Advent Calendar 2015 - Adventar の7日目として書かれています。こんにちは。たなあら (@ara_ta3) | Twitter です。 Darkのアドベントカレンダー…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1623,6 +1649,7 @@
     "pubDate": "2015-10-16T09:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "既に１ヶ月が経とうとしてるけどISUCONに出た時の思い出です。 9/27(日)にISUCONのオンライン予選にチーム「dark」として参加してきました。 darkの由来は Dark - Developers at Real Kommunity | Doorkeeper です 一…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1631,6 +1658,7 @@
     "pubDate": "2015-09-24T09:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "Embulkのpluginを書いてみようかなと思ったんですが、せっかくならScalaで書いてみようかなと思ってその時の備忘録です。 1. 概要 Embulkはこんな感じ（雑github.com pluginはJavaかRubyで書けるようです。 Javaで書けるので、Scalaで…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 5
   },
   {
@@ -1648,6 +1676,7 @@
     "pubDate": "2015-09-16T13:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "9/19(土)にこんなイベントがありました。ngineerxiv.doorkeeper.jp今回シルバーウィーク前だし、そんなに人来ないかもしれないから発表するって言っておこうって思ったら結構発表者多くなってびっくりでしたｗ 今回はScala.jsがネタにあふれて面白そうだった…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1656,6 +1685,7 @@
     "pubDate": "2015-09-07T08:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "Laravel製のマイクロフレームワークLumenにちょっと触ってみました。 その時にテンプレートエンジンにTwigは使えないのかなぁと思ったので色々試してみた時の話です。Lumen - PHP Micro-Framework By Laravellumen.laravel.co…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1664,6 +1694,7 @@
     "pubDate": "2015-08-18T09:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "すんごい昔にgemfileを公開したっていう記事を中途半端に書いてました・・・ｗ 中途半端になってしまったので、この後どうするかとか書いておこうかなと思います。Slack Real Time Messaging APIのfluent pluginを作ってみた話 - 日頃の行いar…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1672,6 +1703,7 @@
     "pubDate": "2015-08-17T09:00:00+09:00",
     "source": "hatena",
     "contentSnippet": "Embulk触ってみたいと思いつつ時が流れていたので、Embulkを使って個人で利用しているSlackの過去のチャットをBigQueryにでも流し込んでみようかなとふと思ったのでやってみようとしました。 やってみようと・・・したんです・・・ｗ※最終的に書き込みは成功…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1689,6 +1721,7 @@
     "pubDate": "2015-06-28T21:30:54+09:00",
     "source": "hatena",
     "contentSnippet": "昔こんな記事を書いていたことを思い出した。コマンドラインロシアンルーレットを試してみる環境を作ったというくだらない話。 - 日頃の行いarata.hatenadiary.comせっかくDocker触ったのでDockerでもやってみた。 Dockerレポジトリはここtarata/c…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1697,6 +1730,7 @@
     "pubDate": "2015-06-28T15:36:38+09:00",
     "source": "hatena",
     "contentSnippet": "Dockerで遊んでみた時のメモ。 httpd動かしただけ。 エラー出て躓いた部分とかも書いてる。 1.MacにDockerをインストール 事前にVirtualBoxのインストールが必要 $brew install docker $brew install boot2docker…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1714,6 +1748,7 @@
     "pubDate": "2015-06-14T02:40:36+09:00",
     "source": "hatena",
     "contentSnippet": "6/6(土)にこんなイベントがありました。(だいたい)新卒エンジニア向け技術交流会 vol.3ngineerxiv.doorkeeper.jp(だいたい)という名前はなぜついたのでしょうか。 こちらをみると3月までのイベントは「新卒」になってますね。 あ・・・←そのイベントの運営…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1722,6 +1757,7 @@
     "pubDate": "2015-06-02T00:40:19+09:00",
     "source": "hatena",
     "contentSnippet": "久しぶりにvagrant内にあるvimでhoge.shというファイルを編集しようとしたらエラーが出た。 \"path/to/hoge.sh\" 0L, 0C Error detected while processing /usr/local/share/vim/vim74/synt…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1748,6 +1784,7 @@
     "pubDate": "2015-05-07T00:17:54+09:00",
     "source": "hatena",
     "contentSnippet": "昔Scalaをyum installしようとしたら2.9系統が入ったので（下記参考）ScalaをyumでInstallして、開発環境を作ってみた。 - 日頃の行いarata.hatenadiary.com 楽ちんに最新版をインストールするのめんどいなと思い、 Itamaeに慣れる…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1765,6 +1802,7 @@
     "pubDate": "2015-04-16T00:38:02+09:00",
     "source": "hatena",
     "contentSnippet": "LumenというLaravelのコンポーネントを利用したフレームワークが出たので、ちょっと触ってみました。Lumen - PHP Micro-Framework By Laravellumen.laravel.comLumenはSilexやSlimに比べてREQUESTS PER…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1791,6 +1829,7 @@
     "pubDate": "2015-04-11T21:30:37+09:00",
     "source": "hatena",
     "contentSnippet": "ScalaでJavaのAWS SDKを使ってDynamoDBを利用した時のメモ 本番ではDynamoDBの本物を利用してましたが、ここではDynamoDB Localを利用します。 Java製のAWS SDKをScalaから利用しています。作業したgithubのレポジトリはこちら…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1799,6 +1838,7 @@
     "pubDate": "2015-02-12T00:07:47+09:00",
     "source": "hatena",
     "contentSnippet": "みなさん、こんばんは。 昨日書いたこちらの記事同様Scala書くのが最近とても楽しいので、Scala関連の記事を書こうと思います。ScalaでTestを書こうと思って、とりあえず出てきたScalaTestというものを試してみました。 （SEO高そうですね使ってみた感想とし…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 8
   },
   {
@@ -1807,6 +1847,7 @@
     "pubDate": "2015-02-11T01:59:16+09:00",
     "source": "hatena",
     "contentSnippet": "Scalaがとても楽しいので、spray-jsonによるScalaコード内でオブジェクトのjson変換を試してみました。 spray/spray-json spray/spray-json · GitHub基本的に上記のレポジトリのコードを元にしました。 Scalaのオブジェクト…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 4
   },
   {
@@ -1833,6 +1874,7 @@
     "pubDate": "2014-12-28T23:31:06+09:00",
     "source": "hatena",
     "contentSnippet": "振り返ってみた。 色々あったなぁー 引きこもりのわりに色んな人に会った気がする。 イベントに誘ってくれたみなさまありがとうござます。 仕事は来年もきっと大変だろうから頑張りまっす。manaveeはちゃんと時間を考えて使わないと厳しいとわかったので、来…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1850,6 +1892,7 @@
     "pubDate": "2014-12-14T00:32:49+09:00",
     "source": "hatena",
     "contentSnippet": "みなさんこんにちは、@ara_ta3です。 この記事はMongoDB Advent Calendar 2014 - Qiita の13日目として書かれてます。MongoDB Advent Calendar 2014 - Qiita private DMPの開発にMongoDBを利…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 4
   },
   {
@@ -1876,6 +1919,7 @@
     "pubDate": "2014-10-30T22:51:15+09:00",
     "source": "hatena",
     "contentSnippet": "みなさん、こんばんは。 @tana_ra です。最近なにかブログを書こうと思うと、 ふとScalaで何かしたいと思うほどにScalaを書きたい気持ちが強くなっています。 病気ですね。ほんとはPlay Frameworkでなにかする記事を書こうと思ったんですが、 眠いので少し時…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1884,6 +1928,7 @@
     "pubDate": "2014-10-12T18:43:37+09:00",
     "source": "hatena",
     "contentSnippet": "みなさんこんばんは。 遂に同期とリレーブログを始めることにしました。 酒呑みたちのリレーブログ - はてなブログ グループ酒呑みたちのリレーブログというわりとひどいタイトルにしたのに誰も文句言いいませんでした。 みんな自覚しているようです。さて、…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1892,6 +1937,7 @@
     "pubDate": "2014-08-02T19:47:04+09:00",
     "source": "hatena",
     "contentSnippet": "タイトルの通りの事をしようとしていたら 404ページの内容を考え始め 気がついたらBLEACHを読んでいました。 いつからコードを書いていると錯覚していたのでしょう。 さて、Slimでエラーハンドリング試してみました。 ドキュメントが完璧だったので特に面白…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1900,6 +1946,7 @@
     "pubDate": "2014-07-14T00:24:41+09:00",
     "source": "hatena",
     "contentSnippet": "風邪を引いてお酒が飲めないのでむしゃくしゃして作りました。 コマンドラインロシアンルーレットを行うだけのレポジトリです。GitHub - ara-ta3/Command-Line-Russian-Roulette: コマンドラインロシアンルーレットするためだけのレポジトリ1日に１…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1908,6 +1955,7 @@
     "pubDate": "2014-07-08T23:15:18+09:00",
     "source": "hatena",
     "contentSnippet": "仕事でMongoDBを利用しているので、ちょっと遊びに作ってみました。tarata/mongo-replication-try · GitHubレプリカセットをPRIMARY / SECONDARY / ARBITERそれぞれ１台で組んで コピーされてるか見たり、PRIMARYを…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1916,6 +1964,7 @@
     "pubDate": "2014-05-09T01:23:23+09:00",
     "source": "hatena",
     "contentSnippet": "最近vue.jsで遊んでいて、 そのexampleページの最後にBrowserifyというのがあったので、試してみました。 vue.js exampleページ Project Boilerplate - vue.jsBrowserify Browserify一言で言うと「jsをマ…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1924,6 +1973,7 @@
     "pubDate": "2014-05-07T00:59:35+09:00",
     "source": "hatena",
     "contentSnippet": "component.jsをやってみようと思ってgithubに行ったら getting startedがあったのでやってみました。レポジトリ component/component · GitHubGetting Started guide/component/getting-st…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 2
   },
   {
@@ -1932,6 +1982,7 @@
     "pubDate": "2014-04-26T22:48:36+09:00",
     "source": "hatena",
     "contentSnippet": "silex+twigでvue.jsを使ってみようと思ったら '{{ message }}' がtwigのdelimiterとして認識されてしまってエラーになった。twigとは Homepage - Twig - The flexible, fast, and secure PHP…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1940,6 +1991,7 @@
     "pubDate": "2014-04-26T01:15:16+09:00",
     "source": "hatena",
     "contentSnippet": "vue.jsで遊んでたらエラーが出ました。 Uncaught TypeError: Cannot read property 'tagName' of null こんなん。 とりあえずググります。jsのエラーだしなー出ないよなー と思ったら出ました(・∀・)@vuejs Tryi…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -1948,6 +2000,7 @@
     "pubDate": "2014-04-24T23:29:35+09:00",
     "source": "hatena",
     "contentSnippet": "文章にするとなんか捗るなと気がついたので書こうと思います。vue.jsという存在をさっき知り やりたいなーって思ってもどうせ一生やらないので今試してみようと思いました← vue.jsとは vue.jsVue.jsは軽量なMVVMライブラリらしいです。（以下より引用） 軽量…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1956,6 +2009,7 @@
     "pubDate": "2014-04-24T23:07:03+09:00",
     "source": "hatena",
     "contentSnippet": "bowerが便利そうと思ってはや数週間 久しぶりに飲まずに帰ったので試してみました。 bowerとは Bower - A package manager for the web簡単に言うとjsのパッケージ管理ツールです。 $bower install jquery $bower …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1964,6 +2018,7 @@
     "pubDate": "2014-04-20T13:34:11+09:00",
     "source": "hatena",
     "contentSnippet": "以前の記事（http://arata.hatenadiary.com/entry/2014/04/17/215022） を試そうとしたら失敗した(´・ω・｀)VirtualBox：4.2.x Vagrant：1.5.3エラー内容 There was an error while …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1972,6 +2027,7 @@
     "pubDate": "2014-04-17T21:50:22+09:00",
     "source": "hatena",
     "contentSnippet": "chefとか使おうとしたんですが、なんかやりたいことはそんな複雑じゃないのになんでこんなことしてるんだろう。。。 となったので、やめました。 普通にコマンド走らせてyum installします。まずは準備です。 cd /path/to/vagrant vagrant init v…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -1980,6 +2036,7 @@
     "pubDate": "2014-03-05T20:56:25+09:00",
     "source": "hatena",
     "contentSnippet": "cakephpの2.0.5をcomposerでinstallしようとしたらなんか上手く行かなかったので 自分で追加しました。 ついでにcomposer.jsonの使い方のメモとして残そうと思います。 composer.json { \"repositories\": [ { \"typ…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -1988,6 +2045,7 @@
     "pubDate": "2014-02-23T01:56:37+09:00",
     "source": "hatena",
     "contentSnippet": "最近いろんなフレームワークに触ってみようと思っていろんなものに触っています。 具体例としてコードを書いています。 phpくらいしか触らなかったせいでplayフレームワークで色々困ったので 言語が変わった時俺はどんなところで困るのか試してみようと思い…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2005,6 +2063,7 @@
     "pubDate": "2013-12-14T17:56:30+09:00",
     "source": "hatena",
     "contentSnippet": "Scala Play Frameworkでエラーが発生したちょいちょいハマったからメモ sbt 0.13.0以上でplay実行したら実行できなかった件 java.lang.NoClassDefFoundError: scala/StringContext at sbt.Comma…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2013,6 +2072,7 @@
     "pubDate": "2013-12-08T21:33:04+09:00",
     "source": "hatena",
     "contentSnippet": "現実逃避のためにScalaのORマッパーを使ってみおうと思ってSlick使ってみた。 環境 Mac OS X scala 2.10.3 sbt 0.13.0 Slick公式サイトのDocument読んでやりますた。 Slick自体はScalaのversionが2.10移行でないと…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2030,6 +2090,7 @@
     "pubDate": "2013-11-28T17:15:12+09:00",
     "source": "hatena",
     "contentSnippet": "国際学会の発表で韓国ソウルに４日間ほど行ってきました。 そこで困るのがwifi環境 ネットがないと生きていけない人間なので ネット環境どうしようと思い、事前にググったら色々見つかりました1. wifi端末のレンタル 2. プリペイド式wifiの利用がありました…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2056,6 +2117,7 @@
     "pubDate": "2013-09-19T21:10:19+09:00",
     "source": "hatena",
     "contentSnippet": "node.jsを使う機会があって、zombie.jsで、あるページにアクセスした時、404のページに飛ぶはずってテストを書く予定だった。すごく使いやすいからみんな使うといいと思う(すてま インストールも簡単。zombie.jsが実行ファイルだとして、 /path/to/zombi…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -2064,6 +2126,7 @@
     "pubDate": "2013-09-19T20:16:49+09:00",
     "source": "hatena",
     "contentSnippet": "playframeworkで作成したWEBページに他のドメインのサイトからajaxでデータを取得しようとした時いつも通り「Access-Control-Allow-Origin」に引っかかった。結論から言えばResponse headerを Access-Control-Allo…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -2081,6 +2144,7 @@
     "pubDate": "2013-09-05T04:15:35+09:00",
     "source": "hatena",
     "contentSnippet": "すごく欲しいなー 作ろうかなーって思ってたら出来ていた件Evernoteで日記ほんとどうでもいいことはこっちで書いていこうと思う。 初期設定の時点でEvernoteのどのブックを対象とするかを選ぶ publishedタグを付ける postach.io のページでsyncを行う。 …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2089,6 +2153,7 @@
     "pubDate": "2013-08-23T23:35:30+09:00",
     "source": "hatena",
     "contentSnippet": "sbtのversionを直したのに(´・ω・｀) playが上手く行かなかった・・・(´・ω・｀) [info] Loading project definition from /path/to/project [warn] module not found: play#sbt-…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2097,6 +2162,7 @@
     "pubDate": "2013-08-23T23:28:38+09:00",
     "source": "hatena",
     "contentSnippet": "エラー内容 Getting org.scala-sbt sbt 0.11.3 ... :: problems summary :: :::: WARNINGS module not found: org.scala-sbt#sbt;0.11.3 ==== local: tried…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2123,6 +2189,7 @@
     "pubDate": "2013-07-08T21:50:25+09:00",
     "source": "hatena",
     "contentSnippet": "遂に、SublimeTextのライセンス買いました。 無料で永遠と使うのも申し訳無くなってきたってのと、ガッツリSublimeを使おうという意思の現れです＼(^o^)／ んで色々とpluginいじってたんですが、ふと、README.mdとかをプレビューしたいなーって思ったら あっ…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 3
   },
   {
@@ -2131,6 +2198,7 @@
     "pubDate": "2013-06-24T19:33:19+09:00",
     "source": "hatena",
     "contentSnippet": "puppetでインストールしたplay framework 2.0.4さんが起動してくれなかった(´・ω・｀) java.io.IOException: No such file or directory at java.io.UnixFileSystem.createFileE…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2139,6 +2207,7 @@
     "pubDate": "2013-06-09T00:45:56+09:00",
     "source": "hatena",
     "contentSnippet": "play framework 2.0.4 でPOSTデータを受け取ってみました。参考にしたのは、ここ (たぶんここでだいたい解決されると・・・ｗ)ただ、Modelから作ったFormでbindFromRequest.getは出来なかった(´・ω・｀) なんでか調査したいところ。 流…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 4
   },
   {
@@ -2147,6 +2216,7 @@
     "pubDate": "2013-06-09T00:02:04+09:00",
     "source": "hatena",
     "contentSnippet": "なんかエラーが良く出るから確認してみた。 ここをちょっとだけ参考にしました。 http://d.hatena.ne.jp/plasticscafe/20100713/1278993562 (ワタシが今適当なことを言ってても、ここの人のせいじゃありません。) case class …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2155,6 +2225,7 @@
     "pubDate": "2013-06-05T13:49:51+09:00",
     "source": "hatena",
     "contentSnippet": "play framework 2.0.4でincludeを行うのはどうすればいいのかなーって思ってたら簡単だったので書いておこうと思った。Play Frameworkのドキュメント(日本語版)に書いてある関数(メソッド？)はどれを呼び出すのかなと思ってたので試してみた。 <h1>…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2181,6 +2252,7 @@
     "pubDate": "2013-05-20T01:43:56+09:00",
     "source": "hatena",
     "contentSnippet": "・ controller ・ viewsの1ファイル ・ viewsのmain(テンプレート) の関係がわかったので書いておこうと思う。 package controllers import play.api._ import play.api.mvc._ object Appl…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 1
   },
   {
@@ -2207,6 +2279,7 @@
     "pubDate": "2013-04-21T22:50:00+09:00",
     "source": "hatena",
     "contentSnippet": "こいつが起きたときはDBの設定の問題(見りゃわかるか(´・ω・｀)ｗ)。94行目だと指定したDB名が存在してないときに起こった。 array( 'connection' => array( 'dsn' => 'mysql:host=localhost;dbname=fuel_sa…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2215,6 +2288,7 @@
     "pubDate": "2013-04-20T23:32:59+09:00",
     "source": "hatena",
     "contentSnippet": "tmuxと押すだけで画面の分割ができるtmux 超便利！すごくわかりやすい説明！簡単な操作方法 分割 Ctrl + b → % 横２つに分割 Ctrl + b → \" 縦２つに分割 移動 Ctrl + b → 矢印 １画面内の移動 終了 Ctrl + b → x 分割された部分 …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2223,6 +2297,7 @@
     "pubDate": "2013-02-25T01:21:49+09:00",
     "source": "hatena",
     "contentSnippet": "ついに学生生活で約４年ほど働いたチューター生活が終わった。 最後の最後にサプライズを用意してくれた。 その昔、誕生日サプライズで一度巧妙に仕組まれた二段階ドッキリをくらい 二度とだまされないと誓ったあの日から ついに！ この日が来た。このサプラ…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2231,6 +2306,7 @@
     "pubDate": "2013-02-22T22:52:56+09:00",
     "source": "hatena",
     "contentSnippet": "とりあえずopen-sesame.war をwebappsに置いたが、即エラー＼(^o^)／ javax.servlet.ServletException: サーブレット openrdf-http-server のServlet.init()が例外を投げました org.apach…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2247,6 +2323,7 @@
     "link": "https://arata.hatenadiary.com/entry/2013/02/21/235621",
     "pubDate": "2013-02-21T23:56:21+09:00",
     "source": "hatena",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2255,6 +2332,7 @@
     "pubDate": "2013-02-18T02:50:25+09:00",
     "source": "hatena",
     "contentSnippet": "そろそろ最後のバイトになると思うので、約4年続いた予備校でのチューター生活を振り返ろうと思う。 とりあえず酔っ払った勢いで １年毎の思い出 覚えている主にした仕事 学んだこと 良かった点 悪かった点 的な感じで振り返ろうと思う。書いている時のテン…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2272,6 +2350,7 @@
     "pubDate": "2013-02-09T22:45:32+09:00",
     "source": "hatena",
     "contentSnippet": "ScalaのフレームワークPlay Frameworkで遊んでるけど仕組みが未だによくわからないからメモを書きまくる。 app/views/main.scala.html @(title: String)(content: Html)(footer: Html) <html> <…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2280,6 +2359,7 @@
     "pubDate": "2013-02-09T04:13:45+09:00",
     "source": "hatena",
     "contentSnippet": "main.scala.htmlとindex.scala.htmlってなんで２つも存在してるのだろうと思ってた。 main.scala.html @(title: String)(content: Html) <html> <head> <title>@title</title> …",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2297,6 +2377,7 @@
     "pubDate": "2013-02-08T23:37:14+09:00",
     "source": "hatena",
     "contentSnippet": "この前サービス・イノベーションってやつでインターンシップ報告をした。サービスマーケティングの5Dの項目から分析して書いた。んで、突っ込まれたところが共感性。 ユーザのニーズに合ってるかどうかの部分ってどう考えたんだっけ的なところを分析して書い…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2332,6 +2413,7 @@
     "pubDate": "2013-01-27T23:09:04+09:00",
     "source": "hatena",
     "contentSnippet": "だらだら過ごさないように目標を決めたほうがいいと思った。 趣味を見つける。 ピアノでクロノトリガーの曲かFFの曲を楽譜見ずに弾けるようにする。 何よりピアノを弾く。 phpのフレームワークにいくつか触る。 scalaを書く。 pythonを書く。 FF10やりたい。…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2340,6 +2422,7 @@
     "pubDate": "2012-11-09T03:30:01+09:00",
     "source": "hatena",
     "contentSnippet": "VoyageGroupのインターンTreasureでのEnding的なものでGReeeeNの「pride」が流れて、俺はこの曲が大好きになった。 動画付きだとこの曲はただの神曲になるなーって勝手に思う今日このごろ やっぱあのインターン行ってよかったなって思う今日このごろ。",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2357,6 +2440,7 @@
     "pubDate": "2012-10-26T03:16:33+09:00",
     "source": "hatena",
     "contentSnippet": "100万人が使うWEBサービスを想像せよ。 いやーインフラの知識が・・・(´・ω・｀) ロードバランサとか存在すら知らんかったし(´・ω・｀)ｗ ただ、ちゃんと仕組みからボトルネックとか考えていくとどこに負担がかかるからどうにかしないとねとかわかる。 んで…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2365,6 +2449,7 @@
     "pubDate": "2012-10-13T22:06:01+09:00",
     "source": "hatena",
     "contentSnippet": "今日はねこまんまでMA8のお話をしてきた。 今後の話を考えるとちょい大変そう。 まぁなんとかなるっしょｗ 今日やったのは 今後の話 さくらVPS レシピの作成 かな。 さくらVPSの設定がだるい。 とりあえずメモ程度にauthorized_keysに複数の公開鍵を設定する…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2400,6 +2485,7 @@
     "pubDate": "2012-10-08T02:54:43+09:00",
     "source": "hatena",
     "contentSnippet": "今日はG2Kのメンバーで会議をしてきた。 決まったことは、MA8に出すアプリの概要とその分担。 俺はAndroidになった。 とりあえず、明日は久しぶりにJAVAを書きたい。 最近コード書いてないし、がんばろうかな。 あ、あと高橋メソッドジェネレータなるものが…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2408,6 +2494,7 @@
     "pubDate": "2012-10-08T02:42:25+09:00",
     "source": "hatena",
     "contentSnippet": "その昔音楽の先生が言ってた気がする。 「伴奏の時はピアノが歌ってるから静かに聴くんだ。」 って これはたしかにそうだなって4歳の頃からピアノをやっていた(やらされていた)私はそう思うのです。 やらされていたとか書いたけど、ピアノの先生がゲーム好き…",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2416,6 +2503,7 @@
     "pubDate": "2012-10-07T23:00:47+09:00",
     "source": "hatena",
     "contentSnippet": "良いBGM(Theme)を聞いてハマったゲーム サガ・フロンティア2 (まぁ半年たってクリアしてないけど) その戦闘BGMをピアノで弾いた奴があって、後半で感動して涙した。",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   },
   {
@@ -2424,6 +2512,7 @@
     "pubDate": "2012-10-06T11:03:54+09:00",
     "source": "hatena",
     "contentSnippet": "なんとなくきままに投稿して行こうと思う^q^",
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/030b3884d90de80fb1086c4bbdb7f47ef8ddb3ab/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
     "bookmarkCount": 0
   }
 ]
