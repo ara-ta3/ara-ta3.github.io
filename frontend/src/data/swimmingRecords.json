@@ -9,6 +9,12 @@
   ],
   "records": [
     {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "distanceMeters": 1300,
+      "note": ""
+    },
+    {
       "id": "2026-11-24",
       "date": "2026-11-24",
       "distanceMeters": 1200,
