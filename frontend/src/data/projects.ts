@@ -1,6 +1,7 @@
 import type { Project } from "@/types/project";
 import Nekometry from "@/assets/images/nekometry.jpg";
 import KurashiLab from "@/assets/images/kurashilab.png";
+import Matharium from "@/assets/images/matharium.png";
 import Appricity from "@/assets/images/appricity.png";
 
 export const projects: Project[] = [
@@ -56,6 +57,24 @@ export const projects: Project[] = [
     imageUrl: KurashiLab as string,
     demoUrl: "https://kurashilab.app/",
     socialLinks: [{ label: "X", url: "https://x.com/KurashiLabApp" }],
+  },
+  {
+    id: "matharium",
+    title: "Matharium",
+    description: "数学のつながりと実社会での活用を探究できるWebサービス",
+    overview:
+      "Matharium（ますありうむ）は、数学の知識同士のつながりと、数学が実社会でどのように活用されているのかを探究するためのWebサービスです。小学校から高校までの数学の概念や理科とのつながり、身近な疑問を通じた応用事例をたどれます。",
+    technologies: ["Astro", "TypeScript", "Cloudflare Pages"],
+    details: [
+      { label: "Project Type", value: "数学の探究・学習サービス" },
+      { label: "Hosting", value: "Cloudflare Pages" },
+      {
+        label: "対象ユーザ",
+        value: "数学のつながりや実社会での活用を知りたい人",
+      },
+    ],
+    imageUrl: Matharium as string,
+    demoUrl: "https://matharium.com/",
   },
   {
     id: "appricity",
