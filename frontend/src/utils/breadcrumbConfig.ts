@@ -56,6 +56,7 @@ export const getDynamicBreadcrumbConfig = (
       const projects = [
         { id: "nekometry", title: "Nekometry" },
         { id: "kurashilab", title: "Kurashi Lab" },
+        { id: "matharium", title: "Matharium" },
         { id: "appricity", title: "Appricity" },
         {
           id: "personal-website",
