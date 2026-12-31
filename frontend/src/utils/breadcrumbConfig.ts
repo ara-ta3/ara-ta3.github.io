@@ -57,7 +57,6 @@ export const getDynamicBreadcrumbConfig = (
         { id: "nekometry", title: "Nekometry" },
         { id: "kurashilab", title: "Kurashi Lab" },
         { id: "matharium", title: "Matharium" },
-        { id: "appricity", title: "Appricity" },
         {
           id: "personal-website",
           title: "個人ウェブサイト(ara-ta3.github.io)",
