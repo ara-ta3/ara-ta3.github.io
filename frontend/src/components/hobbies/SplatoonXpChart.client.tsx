@@ -18,6 +18,7 @@ import {
   formatSplatoonSeasonPeriod,
   splatoonRuleLabels,
   splatoonRules,
+  splatoonRuleSchema,
   summarizeSplatoonTargetAchievement,
 } from "@/domains/hobbies/splatoon";
 
@@ -195,9 +196,12 @@ const SplatoonXpChartClient: React.FC<Props> = ({ records }) => {
             <select
               id="splatoon-target-rule"
               className="rounded-md border border-secondary-200 bg-white px-3 py-2 text-sm text-secondary-900"
-              onChange={(event) =>
-                setTargetRule(event.target.value as SplatoonRule)
-              }
+              onChange={(event) => {
+                const parsed = splatoonRuleSchema.safeParse(event.target.value);
+                if (parsed.success) {
+                  setTargetRule(parsed.data);
+                }
+              }}
               value={targetRule}
             >
               {splatoonRules.map((rule) => (

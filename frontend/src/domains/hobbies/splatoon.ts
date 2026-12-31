@@ -1,3 +1,5 @@
+import { z } from "zod";
+
 export const splatoonRules = [
   "area",
   "tower",
@@ -5,7 +7,9 @@ export const splatoonRules = [
   "clamBlitz",
 ] as const;
 
-export type SplatoonRule = (typeof splatoonRules)[number];
+export const splatoonRuleSchema = z.enum(splatoonRules);
+
+export type SplatoonRule = z.infer<typeof splatoonRuleSchema>;
 
 export const splatoonRuleLabels: Record<SplatoonRule, string> = {
   area: "エリア",
@@ -46,20 +50,19 @@ const splatoonSeasonStartMonths = {
   冬: 12,
 } as const;
 
-type SplatoonSeasonName = keyof typeof splatoonSeasonStartMonths;
+const splatoonSeasonNameSchema = z.enum(["春", "夏", "秋", "冬"]);
 
 export const formatSplatoonSeasonPeriod = (season: string): string | null => {
   const matched = /^(\d{4})([春夏秋冬])/.exec(season);
   const yearText = matched?.[1];
-  const seasonName = matched?.[2];
+  const parsedSeason = splatoonSeasonNameSchema.safeParse(matched?.[2]);
 
-  if (yearText == null || seasonName == null) {
+  if (yearText == null || !parsedSeason.success) {
     return null;
   }
 
   const year = Number.parseInt(yearText, 10);
-  const startMonth =
-    splatoonSeasonStartMonths[seasonName as SplatoonSeasonName];
+  const startMonth = splatoonSeasonStartMonths[parsedSeason.data];
   const isAcrossYears = startMonth === 12;
   const endYear = isAcrossYears ? year + 1 : year;
   const endMonth = isAcrossYears ? 2 : startMonth + 2;

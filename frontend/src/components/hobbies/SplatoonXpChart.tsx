@@ -1,41 +1,20 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
+import ClientOnlyLoader from "@/components/ClientOnlyLoader";
 import type { SplatoonSeasonRecord } from "@/domains/hobbies/splatoon";
 
 type Props = {
   records: readonly SplatoonSeasonRecord[];
 };
 
-type ClientChart = React.ComponentType<Props>;
+const loadSplatoonXpChart = () =>
+  import("@/components/hobbies/SplatoonXpChart.client");
 
-const SplatoonXpChart: React.FC<Props> = (props) => {
-  const [ClientComponent, setClientComponent] = useState<ClientChart | null>(
-    null,
-  );
-
-  useEffect(() => {
-    if (typeof window === "undefined") {
-      return;
-    }
-
-    let mounted = true;
-
-    import("@/components/hobbies/SplatoonXpChart.client")
-      .then((module) => {
-        if (mounted) {
-          setClientComponent(() => module.default);
-        }
-      })
-      .catch((error: unknown) => {
-        console.error("Failed to load SplatoonXpChart.client", error);
-      });
-
-    return () => {
-      mounted = false;
-    };
-  }, []);
-
-  if (!ClientComponent) {
-    return (
+const SplatoonXpChart: React.FC<Props> = (props) => (
+  <ClientOnlyLoader
+    loader={loadSplatoonXpChart}
+    componentProps={props}
+    errorFallbackTitle="シーズン推移チャートの読み込みに失敗しました"
+    loadingFallback={
       <section className="mb-10">
         <h2 className="mb-4 text-2xl font-semibold text-primary-900">
           シーズン推移
@@ -44,10 +23,8 @@ const SplatoonXpChart: React.FC<Props> = (props) => {
           ブラウザ環境でチャートを読み込み中です…
         </div>
       </section>
-    );
-  }
-
-  return <ClientComponent {...props} />;
-};
+    }
+  />
+);
 
 export default SplatoonXpChart;

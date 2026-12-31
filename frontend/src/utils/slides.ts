@@ -1,18 +1,24 @@
 import fs from "node:fs";
 import path from "node:path";
+import { z } from "zod";
 
 import { externalSlides } from "@/data/externalSlides";
 
-export type Slide = {
-  slug: string;
-  title: string;
-  description?: string;
-  image?: string;
-  date?: string;
-  url: string;
-  eventName?: string;
-  eventUrl?: string;
-};
+export const slideSchema = z.object({
+  slug: z.string().min(1),
+  title: z.string().min(1),
+  description: z.string().optional(),
+  image: z.string().optional(),
+  date: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/, "Date must be YYYY-MM-DD")
+    .optional(),
+  url: z.string().min(1),
+  eventName: z.string().optional(),
+  eventUrl: z.url().optional(),
+});
+
+export type Slide = z.infer<typeof slideSchema>;
 
 const getSlidesDir = (): string => {
   const defaultDir = path.resolve(process.cwd(), "../slides");
@@ -52,7 +58,7 @@ const extractDateFromFilename = (slug: string): string | undefined => {
 
 export const parseSlideSource = (slug: string, source: string): Slide => {
   const fm = parseFrontmatter(source);
-  return {
+  return slideSchema.parse({
     slug,
     title: fm.listTitle || fm.title || slug,
     description: fm.listDescription || fm.description || undefined,
@@ -61,7 +67,7 @@ export const parseSlideSource = (slug: string, source: string): Slide => {
     url: `/slides/${slug}.html`,
     eventName: fm.eventName || undefined,
     eventUrl: fm.eventUrl || undefined,
-  };
+  });
 };
 
 export const compareSlides = (a: Slide, b: Slide): number => {
