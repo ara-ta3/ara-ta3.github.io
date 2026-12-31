@@ -90,14 +90,6 @@ async function prepareSlide(page: Page, id: string): Promise<Locator> {
       .bespoke-marp-note {
         display: none !important;
       }
-
-      *,
-      *::before,
-      *::after {
-        animation: none !important;
-        transition: none !important;
-        caret-color: transparent !important;
-      }
     `,
   });
   await page.evaluate(async () => {
