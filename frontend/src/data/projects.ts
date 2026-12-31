@@ -1,7 +1,7 @@
 import type { Project } from "@/types/project";
 import Nekometry from "@/assets/images/nekometry.jpg";
 import KurashiLab from "@/assets/images/kurashilab.png";
-import Appricity from "@/assets/images/appricity.png";
+import Matharium from "@/assets/images/matharium.png";
 
 export const projects: Project[] = [
   {
@@ -58,23 +58,22 @@ export const projects: Project[] = [
     socialLinks: [{ label: "X", url: "https://x.com/KurashiLabApp" }],
   },
   {
-    id: "appricity",
-    title: "Appricity",
-    description:
-      "便利なツールを気軽に共有できる、温かいキュレーションプラットフォーム",
+    id: "matharium",
+    title: "Matharium",
+    description: "数学のつながりと実社会での活用を探究できるWebサービス",
     overview:
-      "Appricity（アプリシティ）は、あなたの『これいいよ』を誰かに届けるためのツール共有サービスです。冬の日の柔らかな日差し（Apricity）のように、日常を少し温かく便利にする発見を循環させることを目指しています。",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+      "Matharium（ますありうむ）は、数学の知識同士のつながりと、数学が実社会でどのように活用されているのかを探究するためのWebサービスです。小学校から高校までの数学の概念や理科とのつながり、身近な疑問を通じた応用事例をたどれます。",
+    technologies: ["Astro", "TypeScript", "Cloudflare Pages"],
     details: [
+      { label: "Project Type", value: "数学の探究・学習サービス" },
+      { label: "Hosting", value: "Cloudflare Pages" },
       {
-        label: "Project Type",
-        value: "ツール共有キュレーションプラットフォーム",
+        label: "対象ユーザ",
+        value: "数学のつながりや実社会での活用を知りたい人",
       },
-      { label: "Hosting", value: "Vercel" },
-      { label: "対象ユーザ", value: "便利なツールを探す/共有したい人" },
     ],
-    imageUrl: Appricity as string,
-    demoUrl: "https://appricity.vercel.app/",
+    imageUrl: Matharium as string,
+    demoUrl: "https://matharium.com/",
   },
   {
     id: "personal-website",

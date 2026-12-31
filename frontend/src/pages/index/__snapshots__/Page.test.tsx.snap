@@ -376,9 +376,9 @@ exports[`Home Snapshot Test > render Home 1`] = `
                   class="h-48 border-b border-secondary-100 rounded-t-lg overflow-hidden bg-secondary-50"
                 >
                   <img
-                    alt="Appricity のプロジェクト画像"
+                    alt="Matharium のプロジェクト画像"
                     class="w-full h-full object-cover"
-                    src="/src/assets/images/appricity.png"
+                    src="/src/assets/images/matharium.png"
                   />
                 </div>
                 <div
@@ -387,12 +387,12 @@ exports[`Home Snapshot Test > render Home 1`] = `
                   <h2
                     class="text-xl font-bold text-primary-700 mb-2"
                   >
-                    Appricity
+                    Matharium
                   </h2>
                   <p
                     class="text-primary-500 text-sm mb-4"
                   >
-                    便利なツールを気軽に共有できる、温かいキュレーションプラットフォーム
+                    数学のつながりと実社会での活用を探究できるWebサービス
                   </p>
                   <div
                     class="flex flex-wrap gap-2 mb-4"
@@ -400,7 +400,7 @@ exports[`Home Snapshot Test > render Home 1`] = `
                     <span
                       class="px-2 py-1 bg-secondary-100 text-primary-700 text-xs font-medium rounded"
                     >
-                      Next.js
+                      Astro
                     </span>
                     <span
                       class="px-2 py-1 bg-secondary-100 text-primary-700 text-xs font-medium rounded"
@@ -410,12 +410,7 @@ exports[`Home Snapshot Test > render Home 1`] = `
                     <span
                       class="px-2 py-1 bg-secondary-100 text-primary-700 text-xs font-medium rounded"
                     >
-                      Tailwind CSS
-                    </span>
-                    <span
-                      class="px-2 py-1 bg-secondary-100 text-primary-700 text-xs font-medium rounded"
-                    >
-                      +1 more
+                      Cloudflare Pages
                     </span>
                   </div>
                   <div
@@ -423,7 +418,7 @@ exports[`Home Snapshot Test > render Home 1`] = `
                   >
                     <a
                       class="inline-flex items-center p-2 text-sm font-medium text-center text-white bg-primary-900 rounded-lg hover:bg-primary-700 focus:ring-4 focus:outline-none focus:ring-primary-300 transition-colors"
-                      href="/projects/appricity"
+                      href="/projects/matharium"
                     >
                       詳細を見る
                       <svg
@@ -444,7 +439,7 @@ exports[`Home Snapshot Test > render Home 1`] = `
                     </a>
                     <a
                       class="text-primary-700 hover:text-primary-900 text-sm font-medium"
-                      href="https://appricity.vercel.app/"
+                      href="https://matharium.com/"
                       rel="noopener noreferrer"
                       target="_blank"
                     >

@@ -4,7 +4,7 @@
   "engines": {
     "node": "26"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.31.0",
   "workspaces": [
     "frontend"
   ],
@@ -12,7 +12,7 @@
     "@marp-team/marp-cli": "^4.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   }
 }
