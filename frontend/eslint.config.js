@@ -14,6 +14,7 @@ export default tseslint.config(
       '.flowbite-react',
       'playwright-report',
       'test-results',
+      'coverage',
     ],
   },
   js.configs.recommended,
