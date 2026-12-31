@@ -12,11 +12,11 @@ const recordedOnFormatter = new Intl.DateTimeFormat("ja-JP", {
 
 const SplatoonGearPage: React.FC = () => {
   const [selectedIndex, setSelectedIndex] = useState(0);
-  const memo = splatoonGearMemos[selectedIndex];
+  const memo = splatoonGearMemos[selectedIndex] ?? splatoonGearMemos[0];
   const visiblePowerGroups = splatoonGearPowerGroups.map((group) => ({
     ...group,
     powers: group.powers.filter((name) =>
-      memo.powers.some(
+      (memo?.powers ?? []).some(
         ([powerName, main, sub]) => powerName === name && (main > 0 || sub > 0),
       ),
     ),
@@ -35,6 +35,10 @@ const SplatoonGearPage: React.FC = () => {
     return () =>
       window.removeEventListener("hashchange", syncSelectionFromHash);
   }, []);
+
+  if (!memo) {
+    return null;
+  }
 
   return (
     <>

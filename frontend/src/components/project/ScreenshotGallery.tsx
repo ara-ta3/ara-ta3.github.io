@@ -16,7 +16,7 @@ const ScreenshotGallery: React.FC<ScreenshotGalleryProps> = ({ imageUrl }) => {
         <div className="w-full gap-1 overflow-hidden bg-white rounded-lg grid grid-cols-1">
           <img
             src={imageUrl}
-            alt="Project Image"
+            alt="Project screenshot"
             className="w-full rounded-lg mb-4"
           />
         </div>

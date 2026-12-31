@@ -3,10 +3,12 @@ import { render } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import SwimmingDistanceChartClient from "@/components/hobbies/SwimmingDistanceChart.client";
 
-const { renderChart } = vi.hoisted(() => ({ renderChart: vi.fn() }));
+const { renderChart } = vi.hoisted(() => ({
+  renderChart: vi.fn<(props: Record<string, unknown>) => void>(),
+}));
 
 vi.mock("react-chartjs-2", () => ({
-  Chart: (props: unknown) => {
+  Chart: (props: Record<string, unknown>) => {
     renderChart(props);
     return <canvas />;
   },
@@ -30,82 +32,81 @@ describe("SwimmingDistanceChartClient", () => {
       />,
     );
 
-    expect(renderChart).toHaveBeenLastCalledWith(
-      expect.objectContaining({
-        data: {
-          labels: [
-            "1月",
-            "2月",
-            "3月",
-            "4月",
-            "5月",
-            "6月",
-            "7月",
-            "8月",
-            "9月",
-            "10月",
-            "11月",
-            "12月",
-          ],
-          datasets: [
-            expect.objectContaining({
-              type: "bar",
-              yAxisID: "y",
-              label: "2026年 距離",
-              data: [
-                0,
-                null,
-                2500,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-              ],
-            }),
-            expect.objectContaining({
-              type: "line",
-              label: "2026年 回数",
-              yAxisID: "yCount",
-              data: [
-                1,
-                null,
-                1,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-              ],
-              spanGaps: false,
-            }),
-          ],
+    const lastCallProps = renderChart.mock.lastCall?.[0];
+    expect(lastCallProps).toMatchObject({
+      data: {
+        labels: [
+          "1月",
+          "2月",
+          "3月",
+          "4月",
+          "5月",
+          "6月",
+          "7月",
+          "8月",
+          "9月",
+          "10月",
+          "11月",
+          "12月",
+        ],
+        datasets: [
+          {
+            type: "bar",
+            yAxisID: "y",
+            label: "2026年 距離",
+            data: [
+              0,
+              null,
+              2500,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+            ],
+          },
+          {
+            type: "line",
+            label: "2026年 回数",
+            yAxisID: "yCount",
+            data: [
+              1,
+              null,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+            ],
+            spanGaps: false,
+          },
+        ],
+      },
+      options: {
+        scales: {
+          y: {
+            position: "left",
+            beginAtZero: true,
+            title: { display: true, text: "距離 (m)" },
+          },
+          yCount: {
+            position: "right",
+            beginAtZero: true,
+            title: { display: true, text: "回数 (回)" },
+            ticks: { precision: 0 },
+          },
         },
-        options: expect.objectContaining({
-          scales: expect.objectContaining({
-            y: expect.objectContaining({
-              position: "left",
-              beginAtZero: true,
-              title: { display: true, text: "距離 (m)" },
-            }),
-            yCount: expect.objectContaining({
-              position: "right",
-              beginAtZero: true,
-              title: { display: true, text: "回数 (回)" },
-              ticks: { precision: 0 },
-            }),
-          }),
-        }),
-      }),
-    );
+      },
+    });
   });
 
   it("年ごとの距離と回数を古い年から別々の系列で表示する", () => {
@@ -132,89 +133,88 @@ describe("SwimmingDistanceChartClient", () => {
       />,
     );
 
-    expect(renderChart).toHaveBeenLastCalledWith(
-      expect.objectContaining({
-        data: expect.objectContaining({
-          datasets: [
-            expect.objectContaining({
-              type: "bar",
-              yAxisID: "y",
-              label: "2025年 距離",
-              data: [
-                null,
-                null,
-                null,
-                null,
-                1000,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-              ],
-            }),
-            expect.objectContaining({
-              type: "line",
-              label: "2025年 回数",
-              yAxisID: "yCount",
-              data: [
-                null,
-                null,
-                null,
-                null,
-                1,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-              ],
-            }),
-            expect.objectContaining({
-              type: "bar",
-              yAxisID: "y",
-              label: "2026年 距離",
-              data: [
-                null,
-                null,
-                null,
-                null,
-                2000,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-              ],
-            }),
-            expect.objectContaining({
-              type: "line",
-              label: "2026年 回数",
-              yAxisID: "yCount",
-              data: [
-                null,
-                null,
-                null,
-                null,
-                1,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-              ],
-            }),
-          ],
-        }),
-      }),
-    );
+    const lastCallProps = renderChart.mock.lastCall?.[0];
+    expect(lastCallProps).toMatchObject({
+      data: {
+        datasets: [
+          {
+            type: "bar",
+            yAxisID: "y",
+            label: "2025年 距離",
+            data: [
+              null,
+              null,
+              null,
+              null,
+              1000,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+            ],
+          },
+          {
+            type: "line",
+            label: "2025年 回数",
+            yAxisID: "yCount",
+            data: [
+              null,
+              null,
+              null,
+              null,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+            ],
+          },
+          {
+            type: "bar",
+            yAxisID: "y",
+            label: "2026年 距離",
+            data: [
+              null,
+              null,
+              null,
+              null,
+              2000,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+            ],
+          },
+          {
+            type: "line",
+            label: "2026年 回数",
+            yAxisID: "yCount",
+            data: [
+              null,
+              null,
+              null,
+              null,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+            ],
+          },
+        ],
+      },
+    });
   });
 });

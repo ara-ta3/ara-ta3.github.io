@@ -2,13 +2,13 @@ import {
   ARTICLE_SOURCES,
   tokyoYearMonthFormatter,
 } from "@/domains/articles/constants";
-import {
+import type {
   ArticleSource,
   MonthlyStat,
   SourceTotals,
   YearlyStat,
 } from "@/domains/articles/types";
-import { Article } from "@/domains/articles/articles";
+import type { Article } from "@/domains/articles/articles";
 
 const createEmptyTotals = (): SourceTotals =>
   ARTICLE_SOURCES.reduce((acc, source) => {
@@ -72,16 +72,17 @@ export const buildMonthlyStats = (
     const key = `${year}-${month}`;
     const label = buildMonthLabel(year, month);
 
-    if (!monthlyMap.has(key)) {
-      monthlyMap.set(key, {
+    let entry = monthlyMap.get(key);
+    if (!entry) {
+      entry = {
         year,
         month,
         label,
         totals: createEmptyTotals(),
-      });
+      };
+      monthlyMap.set(key, entry);
     }
 
-    const entry = monthlyMap.get(key)!;
     incrementTotals(entry.totals, article.source);
   });
 
@@ -92,15 +93,16 @@ export const buildMonthlyStats = (
     return a.year - b.year;
   });
 
-  if (entries.length === 0) {
+  const firstEntry = entries[0];
+  const lastEntry = entries[entries.length - 1];
+  if (!firstEntry || !lastEntry) {
     return [];
   }
 
   const filledStats: MonthlyStat[] = [];
-  const lastEntry = entries[entries.length - 1];
 
-  let currentYear = entries[0].year;
-  let currentMonth = entries[0].month;
+  let currentYear = firstEntry.year;
+  let currentMonth = firstEntry.month;
 
   while (
     currentYear < lastEntry.year ||

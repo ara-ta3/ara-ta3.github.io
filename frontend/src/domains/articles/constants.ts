@@ -1,4 +1,4 @@
-import { ArticleSource } from "@/domains/articles/types";
+import type { ArticleSource } from "@/domains/articles/types";
 
 export const ARTICLE_SOURCES: ArticleSource[] = ["hatena", "zenn", "company"];
 

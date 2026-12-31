@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 const readHeadMetadata = async (page: Page) =>
   page.locator("head").evaluate((head) => ({
     titles: Array.from(head.querySelectorAll("title"), (element) =>
-      element.textContent?.trim(),
+      element.textContent.trim(),
     ),
     descriptions: Array.from(
       head.querySelectorAll('meta[name="description"]'),

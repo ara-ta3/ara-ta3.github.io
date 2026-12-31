@@ -1,4 +1,4 @@
-import { Article } from "@/domains/articles/articles";
+import type { Article } from "@/domains/articles/articles";
 
 export type PopularArticlesOptions = {
   limit?: number;

@@ -1,7 +1,7 @@
 import React from "react";
 import { JsonLd } from "react-schemaorg";
 import type { BreadcrumbList, WithContext } from "schema-dts";
-import { BreadcrumbItem } from "@/hooks/useBreadcrumbs";
+import type { BreadcrumbItem } from "@/hooks/useBreadcrumbs";
 
 interface BreadcrumbSchemaProps {
   items: BreadcrumbItem[];
