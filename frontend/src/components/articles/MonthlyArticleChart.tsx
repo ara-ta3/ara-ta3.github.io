@@ -25,7 +25,7 @@ const MonthlyArticleChart: React.FC<Props> = (props) => {
           setClientComponent(() => module.default);
         }
       })
-      .catch((error) => {
+      .catch((error: unknown) => {
         console.error("Failed to load MonthlyArticleChart.client", error);
       });
 

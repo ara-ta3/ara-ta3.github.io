@@ -4,7 +4,7 @@ import {
   BreadcrumbItem as FlowbiteBreadcrumbItem,
 } from "flowbite-react";
 import { HiHome } from "react-icons/hi";
-import { BreadcrumbItem } from "@/hooks/useBreadcrumbs";
+import type { BreadcrumbItem } from "@/hooks/useBreadcrumbs";
 
 interface BreadcrumbProps {
   items: BreadcrumbItem[];

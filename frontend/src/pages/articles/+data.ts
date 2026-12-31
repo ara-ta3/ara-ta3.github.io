@@ -1,6 +1,6 @@
 import { buildPopularArticles } from "@/domains/articles/popular.usecase";
 import { buildArticleStats } from "@/domains/articles/stats.usecase";
-import { MonthlyStat, YearlyStat } from "@/domains/articles/types";
+import type { MonthlyStat, YearlyStat } from "@/domains/articles/types";
 import {
   fetchAllArticlesWithLimit,
   type Article,

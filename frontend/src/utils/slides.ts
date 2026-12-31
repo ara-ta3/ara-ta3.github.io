@@ -15,31 +15,32 @@ export type Slide = {
 };
 
 const getSlidesDir = (): string => {
-  const candidates = [
-    path.resolve(process.cwd(), "../slides"),
-    path.resolve(process.cwd(), "slides"),
-  ];
+  const defaultDir = path.resolve(process.cwd(), "../slides");
+  const candidates = [defaultDir, path.resolve(process.cwd(), "slides")];
   for (const candidate of candidates) {
     if (fs.existsSync(candidate)) return candidate;
   }
-  return candidates[0];
+  return defaultDir;
 };
 
 const parseFrontmatter = (source: string): Record<string, string> => {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  if (!match) return {};
+  const block = match?.[1];
+  if (!block) return {};
   const result: Record<string, string> = {};
-  for (const line of match[1].split(/\r?\n/)) {
+  for (const line of block.split(/\r?\n/)) {
     const m = line.match(/^([A-Za-z_][A-Za-z0-9_-]*)\s*:\s*(.*)$/);
-    if (!m) continue;
-    let value = m[2].trim();
+    const key = m?.[1];
+    const rawValue = m?.[2];
+    if (!key || rawValue === undefined) continue;
+    let value = rawValue.trim();
     if (
       (value.startsWith('"') && value.endsWith('"')) ||
       (value.startsWith("'") && value.endsWith("'"))
     ) {
       value = value.slice(1, -1);
     }
-    result[m[1]] = value;
+    result[key] = value;
   }
   return result;
 };

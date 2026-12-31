@@ -119,8 +119,10 @@ const SplatoonXpChartClient: React.FC<Props> = ({ records }) => {
             }
 
             const rule = splatoonRules[context.datasetIndex];
-            const originalRank = records[context.dataIndex]?.results[rule].rank;
-            return originalRank > RANK_CHART_LIMIT
+            const originalRank = rule
+              ? records[context.dataIndex]?.results[rule].rank
+              : undefined;
+            return originalRank !== undefined && originalRank > RANK_CHART_LIMIT
               ? `${context.dataset.label}: 20,000位以下`
               : `${context.dataset.label}: ${value.toLocaleString("ja-JP")}位`;
           },

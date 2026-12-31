@@ -4,6 +4,20 @@ import { render } from "@testing-library/react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import type { BreadcrumbItem } from "@/hooks/useBreadcrumbs";
 
+type BreadcrumbListJsonLd = {
+  "@context"?: string;
+  "@type"?: string;
+  itemListElement: Array<{
+    "@type": string;
+    position: number;
+    name: string;
+    item: string;
+  }>;
+};
+
+const parseBreadcrumbJsonLd = (scriptTag: Element | null) =>
+  JSON.parse(scriptTag?.textContent || "{}") as BreadcrumbListJsonLd;
+
 describe("BreadcrumbSchema", () => {
   it("空の配列の場合は何も出力しない", () => {
     const { container } = render(<BreadcrumbSchema items={[]} />);
@@ -24,7 +38,7 @@ describe("BreadcrumbSchema", () => {
     );
     expect(scriptTag).toBeInTheDocument();
 
-    const jsonLD = JSON.parse(scriptTag?.textContent || "{}");
+    const jsonLD = parseBreadcrumbJsonLd(scriptTag);
 
     expect(jsonLD).toEqual({
       "@context": "https://schema.org",
@@ -62,7 +76,7 @@ describe("BreadcrumbSchema", () => {
     const scriptTag = container.querySelector(
       'script[type="application/ld+json"]',
     );
-    const jsonLD = JSON.parse(scriptTag?.textContent || "{}");
+    const jsonLD = parseBreadcrumbJsonLd(scriptTag);
 
     expect(jsonLD.itemListElement).toHaveLength(1);
     expect(jsonLD.itemListElement[0]).toEqual({
@@ -83,9 +97,9 @@ describe("BreadcrumbSchema", () => {
     const scriptTag = container.querySelector(
       'script[type="application/ld+json"]',
     );
-    const jsonLD = JSON.parse(scriptTag?.textContent || "{}");
+    const jsonLD = parseBreadcrumbJsonLd(scriptTag);
 
-    expect(jsonLD.itemListElement[0].item).toBe("https://example.com");
+    expect(jsonLD.itemListElement[0]?.item).toBe("https://example.com");
   });
 
   it("複数アイテムに1から連番のposition値を設定する", () => {
@@ -101,14 +115,12 @@ describe("BreadcrumbSchema", () => {
     const scriptTag = container.querySelector(
       'script[type="application/ld+json"]',
     );
-    const jsonLD = JSON.parse(scriptTag?.textContent || "{}");
+    const jsonLD = parseBreadcrumbJsonLd(scriptTag);
 
     expect(jsonLD.itemListElement).toHaveLength(4);
-    jsonLD.itemListElement.forEach(
-      (item: { position: number }, index: number) => {
-        expect(item.position).toBe(index + 1);
-      },
-    );
+    jsonLD.itemListElement.forEach((item, index) => {
+      expect(item.position).toBe(index + 1);
+    });
   });
 
   it("application/ld+json形式のscriptタグを生成する", () => {

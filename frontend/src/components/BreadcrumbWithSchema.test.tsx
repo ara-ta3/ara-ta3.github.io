@@ -10,6 +10,15 @@ vi.mock("@/hooks/useBreadcrumbs", () => ({
 
 const mockUseBreadcrumbs = vi.mocked(useBreadcrumbs);
 
+type BreadcrumbListJsonLd = {
+  itemListElement: Array<{
+    name: string;
+  }>;
+};
+
+const parseBreadcrumbJsonLd = (scriptTag: Element | null) =>
+  JSON.parse(scriptTag?.textContent || "{}") as BreadcrumbListJsonLd;
+
 describe("BreadcrumbWithSchema", () => {
   beforeEach(() => {
     vi.clearAllMocks();
@@ -70,11 +79,11 @@ describe("BreadcrumbWithSchema", () => {
     const scriptTag = container.querySelector(
       'script[type="application/ld+json"]',
     );
-    const jsonLD = JSON.parse(scriptTag?.textContent || "{}");
+    const jsonLD = parseBreadcrumbJsonLd(scriptTag);
 
     expect(jsonLD.itemListElement).toHaveLength(2);
-    expect(jsonLD.itemListElement[0].name).toBe("ホーム");
-    expect(jsonLD.itemListElement[1].name).toBe("記事一覧");
+    expect(jsonLD.itemListElement[0]?.name).toBe("ホーム");
+    expect(jsonLD.itemListElement[1]?.name).toBe("記事一覧");
   });
 
   it("3階層のパンくずリストで全階層を表示しJSON-LDに反映する", () => {
@@ -101,11 +110,13 @@ describe("BreadcrumbWithSchema", () => {
     const scriptTag = container.querySelector(
       'script[type="application/ld+json"]',
     );
-    const jsonLD = JSON.parse(scriptTag?.textContent || "{}");
+    const jsonLD = parseBreadcrumbJsonLd(scriptTag);
 
     expect(jsonLD.itemListElement).toHaveLength(3);
-    expect(
-      jsonLD.itemListElement.map((item: { name: string }) => item.name),
-    ).toEqual(["ホーム", "個人開発", "個人ウェブサイト"]);
+    expect(jsonLD.itemListElement.map((item) => item.name)).toEqual([
+      "ホーム",
+      "個人開発",
+      "個人ウェブサイト",
+    ]);
   });
 });

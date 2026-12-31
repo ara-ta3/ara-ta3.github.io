@@ -42,7 +42,7 @@ export const getDynamicBreadcrumbConfig = (
 ): BreadcrumbConfig | null => {
   const segments = pathname.split("/").filter(Boolean);
 
-  if (segments.length === 0) return breadcrumbConfig["/"];
+  if (segments.length === 0) return breadcrumbConfig["/"] ?? null;
 
   const exactMatch = breadcrumbConfig[pathname];
   if (exactMatch) return exactMatch;
@@ -50,6 +50,7 @@ export const getDynamicBreadcrumbConfig = (
   // 個人開発詳細ページ（/projects/id）の場合
   if (segments.length === 2 && segments[0] === "projects") {
     const projectId = segments[1];
+    if (!projectId) return null;
 
     // 個人開発名を動的に取得
     const getProjectName = (id: string): string => {

@@ -19,12 +19,10 @@ const STORED_ARTICLES: Article[] = (articlesData as StoredArticle[])
   .map((article) => ({ ...article, pubDate: new Date(article.pubDate) }))
   .sort((a, b) => b.pubDate.getTime() - a.pubDate.getTime());
 
-export async function fetchAllArticles(): Promise<Article[]> {
+export function fetchAllArticles(): Promise<Article[]> {
   return fetchAllArticlesWithLimit(10);
 }
 
-export async function fetchAllArticlesWithLimit(
-  limit: number,
-): Promise<Article[]> {
-  return STORED_ARTICLES.slice(0, limit);
+export function fetchAllArticlesWithLimit(limit: number): Promise<Article[]> {
+  return Promise.resolve(STORED_ARTICLES.slice(0, limit));
 }

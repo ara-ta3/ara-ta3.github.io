@@ -21,7 +21,9 @@ describe("StructuredData", () => {
       'script[type="application/ld+json"]',
     );
     expect(scripts).toHaveLength(1);
-    expect(JSON.parse(scripts[0].textContent ?? "")).toEqual({
+    const firstScript = scripts[0];
+    expect(firstScript).toBeDefined();
+    expect(JSON.parse(firstScript?.textContent || "{}")).toEqual({
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: "ara-ta3の個人サイト | 技術記事・登壇資料・個人開発",
@@ -53,7 +55,9 @@ describe("StructuredData", () => {
       'script[type="application/ld+json"]',
     );
     expect(scripts).toHaveLength(1);
-    expect(JSON.parse(scripts[0].textContent ?? "")).toEqual({
+    const firstScript = scripts[0];
+    expect(firstScript).toBeDefined();
+    expect(JSON.parse(firstScript?.textContent || "{}")).toEqual({
       "@context": "https://schema.org",
       "@type": "WebPage",
       name: "記事",

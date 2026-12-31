@@ -50,14 +50,16 @@ type SplatoonSeasonName = keyof typeof splatoonSeasonStartMonths;
 
 export const formatSplatoonSeasonPeriod = (season: string): string | null => {
   const matched = /^(\d{4})([春夏秋冬])/.exec(season);
+  const yearText = matched?.[1];
+  const seasonName = matched?.[2];
 
-  if (matched == null) {
+  if (yearText == null || seasonName == null) {
     return null;
   }
 
-  const year = Number.parseInt(matched[1], 10);
+  const year = Number.parseInt(yearText, 10);
   const startMonth =
-    splatoonSeasonStartMonths[matched[2] as SplatoonSeasonName];
+    splatoonSeasonStartMonths[seasonName as SplatoonSeasonName];
   const isAcrossYears = startMonth === 12;
   const endYear = isAcrossYears ? year + 1 : year;
   const endMonth = isAcrossYears ? 2 : startMonth + 2;

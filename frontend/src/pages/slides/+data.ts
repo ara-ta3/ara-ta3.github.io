@@ -4,7 +4,7 @@ export type Data = {
   slides: Slide[];
 };
 
-export default async function data(): Promise<Data> {
+export default function data(): Data {
   return {
     slides: getAllSlides(),
   };

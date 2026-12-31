@@ -30,8 +30,9 @@ export const useBreadcrumbs = (pathname: string): BreadcrumbItem[] => {
 
     const items = buildBreadcrumbs(pathname);
 
-    if (items.length > 0) {
-      items[items.length - 1].isLast = true;
+    const lastItem = items[items.length - 1];
+    if (lastItem) {
+      lastItem.isLast = true;
       items.slice(0, -1).forEach((item) => {
         item.isLast = false;
       });

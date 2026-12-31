@@ -27,7 +27,7 @@ export const projects: Project[] = [
       { label: "CI/CD", value: "GitHub Actions" },
       { label: "対象ユーザ", value: "猫の飼い主" },
     ],
-    imageUrl: Nekometry as string,
+    imageUrl: Nekometry,
     demoUrl: "https://nekometry.com/",
     socialLinks: [
       { label: "Instagram", url: "https://www.instagram.com/nekometry/" },
@@ -53,7 +53,7 @@ export const projects: Project[] = [
       { label: "CI/CD", value: "GitHub Actions" },
       { label: "対象ユーザ", value: "暮らしのお金を試算したい人" },
     ],
-    imageUrl: KurashiLab as string,
+    imageUrl: KurashiLab,
     demoUrl: "https://kurashilab.app/",
     socialLinks: [{ label: "X", url: "https://x.com/KurashiLabApp" }],
   },
@@ -72,7 +72,7 @@ export const projects: Project[] = [
         value: "数学のつながりや実社会での活用を知りたい人",
       },
     ],
-    imageUrl: Matharium as string,
+    imageUrl: Matharium,
     demoUrl: "https://matharium.com/",
   },
   {
