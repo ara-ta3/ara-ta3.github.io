@@ -20,7 +20,7 @@ workflows:
         - 'peter-evans/create-pull-request@v8.1.4'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/arbitre@v3.0.0'
+        - 'jdx/arbitre@v3.2.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -59,9 +59,9 @@ dependencies:
         commit: 'sha1-2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2'
         owner_id: 9919
         repo_id: 259445878
-    'jdx/arbitre@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-89e2bcc95c89e7d4509061a19636c436f808a726'
+    'jdx/arbitre@v3.2.0':
+        ref: 'v3.2.0'
+        commit: 'sha1-5af0583c9b2d2fa84da88c0fa459e941abdee12b'
         owner_id: 216188
         repo_id: 1404951382
         uses:
