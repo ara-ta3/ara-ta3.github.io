@@ -1,19 +1,14 @@
 import React from "react";
 import SwimmingDistanceChart from "@/components/hobbies/SwimmingDistanceChart";
-import type {
-  SwimmingRaceResult,
-  SwimmingRecord,
-} from "@/domains/hobbies/swimming";
 import {
   buildSwimmingSummary,
   formatSwimmingDate,
   formatSwimmingDistance,
+  parseSwimmingRecordsData,
 } from "@/domains/hobbies/swimming";
 import swimmingRecordsData from "@/data/swimmingRecords.json";
 
-const records: readonly SwimmingRecord[] = swimmingRecordsData.records;
-const raceResults: readonly SwimmingRaceResult[] =
-  swimmingRecordsData.raceResults;
+const { records, raceResults } = parseSwimmingRecordsData(swimmingRecordsData);
 
 const SwimmingRecordBook: React.FC = () => {
   const summary = buildSwimmingSummary(records);

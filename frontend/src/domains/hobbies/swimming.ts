@@ -1,17 +1,45 @@
-export type SwimmingRecord = {
-  id: string;
-  date: string;
-  distanceMeters: number;
-  note: string;
-};
+import { z } from "zod";
 
-export type SwimmingRaceResult = {
-  id: string;
-  date?: string;
-  meetName?: string;
-  event: string;
-  timeSeconds: number;
-};
+const isoDateStringSchema = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "Date must be YYYY-MM-DD")
+  .refine((value) => {
+    const [year, month, day] = value.split("-").map(Number);
+    if (!year || !month || !day) return false;
+    const date = new Date(Date.UTC(year, month - 1, day));
+    return (
+      date.getUTCFullYear() === year &&
+      date.getUTCMonth() === month - 1 &&
+      date.getUTCDate() === day
+    );
+  }, "Invalid calendar date");
+
+export const swimmingRecordSchema = z.object({
+  id: z.string().min(1),
+  date: isoDateStringSchema,
+  distanceMeters: z.number().nonnegative(),
+  note: z.string(),
+});
+
+export const swimmingRaceResultSchema = z.object({
+  id: z.string().min(1),
+  date: isoDateStringSchema.optional(),
+  meetName: z.string().optional(),
+  event: z.string().min(1),
+  timeSeconds: z.number().positive(),
+});
+
+export const swimmingRecordsDataSchema = z.object({
+  records: z.array(swimmingRecordSchema),
+  raceResults: z.array(swimmingRaceResultSchema),
+});
+
+export type SwimmingRecord = z.infer<typeof swimmingRecordSchema>;
+export type SwimmingRaceResult = z.infer<typeof swimmingRaceResultSchema>;
+export type SwimmingRecordsData = z.infer<typeof swimmingRecordsDataSchema>;
+
+export const parseSwimmingRecordsData = (raw: unknown): SwimmingRecordsData =>
+  swimmingRecordsDataSchema.parse(raw);
 
 export type SwimmingMonthSummary = {
   year: number;
