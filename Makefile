@@ -55,6 +55,9 @@ test/update:
 test/watch:
 	$(PNPM) -C $(WEB_DIR) exec vitest --watch
 
+test/coverage:
+	$(PNPM) -C $(WEB_DIR) exec vitest --run --coverage
+
 test/e2e:
 	$(PNPM) -C $(WEB_DIR) exec playwright test
 
